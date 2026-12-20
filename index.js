@@ -8,4 +8,4 @@ const result = new Intl.DateTimeFormat("en-GB", {
   timeZone: "UTC",
 }).format(date);
 
-console.log(result);
+console.log("Tanggal: " + result);

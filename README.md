@@ -72,6 +72,10 @@ Tanggal: 18/11/2026
 - **Cara rekan tim mendapatkannya:** Rekan tim berpindah ke branch `main` lalu menarik pembaruan terbaru dengan menjalankan `git switch main` dan `git pull --ff-only`.
 
 ### Hasil
+<img width="1600" height="641" alt="WhatsApp Image 2026-12-20 at 22 45 14" src="https://github.com/user-attachments/assets/8b461c40-1a36-48ef-8d69-dc267ef73e44" />
+
+
+
 <img width="1896" height="892" alt="image" src="https://github.com/user-attachments/assets/14489700-a495-4a07-b492-75e34773de2a" />
 
 <img width="1897" height="902" alt="image" src="https://github.com/user-attachments/assets/aeaa66f3-39b6-4105-acc8-35c4f1dcd3d2" />

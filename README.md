@@ -10,7 +10,7 @@ Aplikasi CLI untuk latihan branch, pull request, dan code review IF13AT13.
 ## Instalasi
 
 ```bash
-git clone git@github.com:PEMILIK/REPO-LATIHAN.git atp-w09
+git clone git@github.com:muhammadairlangga24-schl/ATP_PraktikumGIT.git atp-w09
 cd atp-w09
 npm ci --offline --no-audit --no-fund
 ```
@@ -21,8 +21,7 @@ npm ci --offline --no-audit --no-fund
 npm start
 ```
 
-Keluaran awal yang diharapkan: `18/11/2026`.
-
+Keluaran awal sebelum perubahan Role B adalah `18/11/2026`. Setelah seluruh PR digabungkan ke `main`, keluaran yang ditampilkan adalah `Tanggal: 18/11/2026`.
 
 ---
 
@@ -37,7 +36,9 @@ Keluaran awal yang diharapkan: `18/11/2026`.
 ### Tautan Pull Request & Status
 
 - **PR Role B (`feat/label-tanggal` → `main`):** https://github.com/muhammadairlangga24-schl/ATP_PraktikumGIT/pull/2
-- **Status:** Merged (commit merge `dbb7122`, digabungkan bersama PR #1 `docs/petunjuk-jalankan` di `main`)
+  - **Status:** Merged (commit `bd52e15`, merge commit `dbb7122`, perubahan pada `index.js` baris 11)
+- **PR Role A (`docs/petunjuk-jalankan` → `main`):** https://github.com/muhammadairlangga24-schl/ATP_PraktikumGIT/pull/1
+  - **Status:** Merged (commit `b7d6085`, merge commit `595f817`, perubahan pada `README.md`)
 
 ### Keluaran `git log --oneline -5` (dari `main` lokal)
 
@@ -66,10 +67,15 @@ Tanggal: 18/11/2026
 
 ### Cek Pemahaman
 
-- **Posisi commit setelah dibuat:** tersimpan secara lokal pada branch `feat/label-tanggal` di LXC `student12`, lalu ikut tersalin ke branch remote yang sama di GitHub setelah `git push`.
-- **Waktu perubahan masuk ke `main` di GitHub:** saat Pull Request di-*merge* ke `main`, bukan ketika `git commit` atau `git push` dijalankan.
-- **Cara rekan tim mendapatkannya:** berpindah ke branch `main` lalu menarik pembaruan terbaru dengan `git switch main` dan `git pull --ff-only`.
+- **Keberadaan commit setelah dibuat:** Saat `git commit` selesai, commit tersimpan di repositori lokal pada branch `feat/label-tanggal` di LXC `student12` dan belum berada di `main`. Salinannya baru muncul di branch yang sama di GitHub setelah `git push`.
+- **Waktu perubahan masuk ke `main` di GitHub:** Perubahan masuk ke `main` di GitHub saat Pull Request di-*merge*, bukan ketika `git commit` atau `git push` dilakukan.
+- **Cara rekan tim mendapatkannya:** Rekan tim berpindah ke branch `main` lalu menarik pembaruan terbaru dengan menjalankan `git switch main` dan `git pull --ff-only`.
 
-## Hasil
-<img width="1600" height="1000" alt="WhatsApp Image 2026-12-20 at 22 46 46" src="https://github.com/user-attachments/assets/29c6b9f7-a8c9-4a1f-8798-b4cd5bf1d165" />
-<img width="1917" height="768" alt="image" src="https://github.com/user-attachments/assets/7daf9b4a-80f7-4c1b-8256-1d41a52080af" />
+### Hasil
+<img width="1896" height="892" alt="image" src="https://github.com/user-attachments/assets/14489700-a495-4a07-b492-75e34773de2a" />
+
+<img width="1897" height="902" alt="image" src="https://github.com/user-attachments/assets/aeaa66f3-39b6-4105-acc8-35c4f1dcd3d2" />
+
+<img width="1892" height="898" alt="image" src="https://github.com/user-attachments/assets/c69316c7-a606-4c7a-9ec7-8e6e0b2e732a" />
+
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/85d7c78b-75cc-4622-8dcb-5adc8c1737e5" />
